@@ -5,12 +5,12 @@
   {
    "id": "io.github.licht-jb.glassisland.fix",
    "name": "GlassIsland Fix",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "author": "Licht (fix by 奶蛙)",
    "description": "Glass background for expanded Dynamic Island controls, with an opaque header so the hardware pill does not float inside clear glass on short activities like the timer. Turn the original GlassIsland off before enabling this.",
    "section": "Dynamic Island",
-   "file": "packages/io.github.licht-jb.glassisland.fix-0.1.1.json",
-   "sha256": "00d5d06442e0e08889b11848892712da91c3a958780ca0376a897d0f03bb518f"
+   "file": "packages/io.github.licht-jb.glassisland.fix-0.1.2.json",
+   "sha256": "ce8cadace964261b61a543f9631c2b32bb05f05620eb7550bb72dc4ca575374a"
   }
  ]
 }
