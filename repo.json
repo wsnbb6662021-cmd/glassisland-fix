@@ -15,12 +15,12 @@
   {
    "id": "local.islandglow.cycle",
    "name": "灵动岛光晕 · 变色版",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "author": "Lumid · 007over汉化 · 变色 by 奶蛙",
-   "description": "灵动岛光晕加自定义变色：自己填一组颜色（逗号分隔的#RRGGBB），光晕在这些颜色间平滑循环切换，周期可调。关掉变色用单色。原版请先关掉。",
+   "description": "灵动岛光晕：颜色选「自定义」后，在自定义颜色框里填两种及以上颜色（逗号分隔的#RRGGBB）就会在这些颜色间平滑循环变色，只填一种就是单色。原版请先关掉。",
    "section": "Dynamic Island",
-   "file": "packages/local.islandglow.cycle-0.3.1.json",
-   "sha256": "deb1aa459ef0233ffacd81dcd9781aff78e9d6d69ee20fdb49dde94972334278"
+   "file": "packages/local.islandglow.cycle-0.3.2.json",
+   "sha256": "307b26bcba7497ffff9e445120a01f706d72429fd9db990849682da55addb93b"
   }
  ]
 }
