@@ -25,12 +25,12 @@
   {
    "id": "local.wallpaperzoom",
    "name": "壁纸缩放与桌面景深",
-   "version": "1.0",
+   "version": "1.1",
    "author": "xiaochen (Velvet 提取) · 奶蛙",
    "description": "只保留 iOS 18 经典壁纸缩放与桌面景深：打开/关闭 App 时壁纸缩放、桌面后退景深。不改打开/关闭动画速度。提取自 Velvet 经典优雅动画，完整版 Velvet 请勿同时启用。",
    "section": "Dynamic Island",
-   "file": "packages/local.wallpaperzoom-1.0.json",
-   "sha256": "fdc2d71d6fb2383f2d88b3eb3f7824b38cbb945f796f8666ee316d0afb666efa"
+   "file": "packages/local.wallpaperzoom-1.1.json",
+   "sha256": "ebf71ae3140d4e84089da496a8c83d87651fa3816b48026b627bc899f873b999"
   }
  ]
 }
