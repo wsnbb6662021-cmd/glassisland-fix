@@ -23,14 +23,14 @@
    "sha256": "307b26bcba7497ffff9e445120a01f706d72429fd9db990849682da55addb93b"
   },
   {
-   "id": "com.xiaochen.classicanims",
-   "name": "动画 · 经典优雅动画 · Velvet",
-   "version": "1.2.2",
-   "author": "xiaochen",
-   "description": "丝滑打断精调版：修复部分居中缩放小组件打开异常，优雅轻快打开与舒缓关闭（独立双滑块），App 与小组件连续打断不吞点击，经典壁纸缩放（零后台耗电，实时生效）。\n同类「动画速度/风格」勿同时启用\n关键词：动画 经典 打断 壁纸缩放 Velvet",
-   "section": "10 外观动画",
-   "file": "packages/com.xiaochen.classicanims-1.2.2.json",
-   "sha256": "df6c79330499d97a614a83dd53e407ae8a595307bd5a691dae09fc059887dfec"
+   "id": "local.wallpaperzoom",
+   "name": "壁纸缩放与桌面景深",
+   "version": "1.0",
+   "author": "xiaochen (Velvet 提取) · 奶蛙",
+   "description": "只保留 iOS 18 经典壁纸缩放与桌面景深：打开/关闭 App 时壁纸缩放、桌面后退景深。不改打开/关闭动画速度。提取自 Velvet 经典优雅动画，完整版 Velvet 请勿同时启用。",
+   "section": "Dynamic Island",
+   "file": "packages/local.wallpaperzoom-1.0.json",
+   "sha256": "fdc2d71d6fb2383f2d88b3eb3f7824b38cbb945f796f8666ee316d0afb666efa"
   }
  ]
 }
