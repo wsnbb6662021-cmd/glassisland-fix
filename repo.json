@@ -11,6 +11,16 @@
    "section": "Dynamic Island",
    "file": "packages/io.github.licht-jb.glassisland.fix-0.1.5.json",
    "sha256": "25124ed5a62ca72ad5f203c5ad20922d91e5220ead715093d62c9a1ebf2badca"
+  },
+  {
+   "id": "local.islandglow.cycle",
+   "name": "灵动岛光晕 · 变色版",
+   "version": "0.3.1",
+   "author": "Lumid · 007over汉化 · 变色 by 奶蛙",
+   "description": "灵动岛光晕加自定义变色：自己填一组颜色（逗号分隔的#RRGGBB），光晕在这些颜色间平滑循环切换，周期可调。关掉变色用单色。原版请先关掉。",
+   "section": "Dynamic Island",
+   "file": "packages/local.islandglow.cycle-0.3.1.json",
+   "sha256": "deb1aa459ef0233ffacd81dcd9781aff78e9d6d69ee20fdb49dde94972334278"
   }
  ]
 }
